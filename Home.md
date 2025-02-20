@@ -31,3 +31,9 @@ Back home, Zoe scrolls through a recipe blog for inspiration. She saves a few re
 
 # Business Requirement 
 Reduce money spent from eating out by planning meals to cook at home.
+
+# Use Cases
+* UC1: Create a weekly meal plan
+* UC2: Generate a shopping list
+* UC3: Maintain an inventory of ingredients
+* UC4: Maintain a database of recipes
