@@ -46,4 +46,11 @@ Reduce money spent from eating out by planning meals to cook at home.
 * UC3: Maintain an inventory of ingredients
   * [FR8: Add ingredients to ingredients list](https://github.com/drossano/cs690-meal-planner-project/issues/9)
   * [FR9: View Ingredients List](https://github.com/drossano/cs690-meal-planner-project/issues/10)
+  * [FR10: Remove item from ingredients list](https://github.com/drossano/cs690-meal-planner-project/issues/11)
 * UC4: Maintain a database of recipes
+  * [FRll: Add recipes to list](https://github.com/drossano/cs690-meal-planner-project/issues/12)
+  * [FR12: Add ingredients to recipe](https://github.com/drossano/cs690-meal-planner-project/issues/13)
+  * [FR13: Remove ingredients from recipe](https://github.com/drossano/cs690-meal-planner-project/issues/14)
+  * [FR14: Remove recipe](https://github.com/drossano/cs690-meal-planner-project/issues/15)
+  * [FR15: Show ingredients list for recipe](https://github.com/drossano/cs690-meal-planner-project/issues/16)
+  * [FR16: Show list of recipes](https://github.com/drossano/cs690-meal-planner-project/issues/17)
