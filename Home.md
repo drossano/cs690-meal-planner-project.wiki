@@ -34,6 +34,16 @@ Reduce money spent from eating out by planning meals to cook at home.
 
 # Use Cases
 * UC1: Create a weekly meal plan
+  * [FR1: View Meal Plan](https://github.com/drossano/cs690-meal-planner-project/issues/1)
+  * [FR2: Add dish to meal plan day](https://github.com/drossano/cs690-meal-planner-project/issues/2)
+  * [FR3: Add dish to meal plan meal](https://github.com/drossano/cs690-meal-planner-project/issues/3)
+  * [FR4: Clear meal plan](https://github.com/drossano/cs690-meal-planner-project/issues/5)
+  * [FR5: Remove a dish from a meal](https://github.com/drossano/cs690-meal-planner-project/issues/6)
+  * [NFR1: Display meal plan as a table](https://github.com/drossano/cs690-meal-planner-project/issues/4)
 * UC2: Generate a shopping list
+  * [FR6: Generate a shopping list from meal plan](https://github.com/drossano/cs690-meal-planner-project/issues/7)
+  * [FR7: Generate a shopping list from the meal plan ONLY from ingredients not in your ingredients list](https://github.com/drossano/cs690-meal-planner-project/issues/8)
 * UC3: Maintain an inventory of ingredients
+  * [FR8: Add ingredients to ingredients list](https://github.com/drossano/cs690-meal-planner-project/issues/9)
+  * [FR9: View Ingredients List](https://github.com/drossano/cs690-meal-planner-project/issues/10)
 * UC4: Maintain a database of recipes
