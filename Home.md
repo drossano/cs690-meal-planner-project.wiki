@@ -54,3 +54,6 @@ Reduce money spent from eating out by planning meals to cook at home.
   * [FR14: Remove recipe](https://github.com/drossano/cs690-meal-planner-project/issues/15)
   * [FR15: Show ingredients list for recipe](https://github.com/drossano/cs690-meal-planner-project/issues/16)
   * [FR16: Show list of recipes](https://github.com/drossano/cs690-meal-planner-project/issues/17)
+
+# Constraints
+This project will be written in .NET 8.0 and use a console user interface. 
