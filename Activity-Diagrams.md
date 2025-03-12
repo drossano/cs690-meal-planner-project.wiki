@@ -5,4 +5,4 @@
 # UC3: Maintain an inventory of ingredients
 ![uc3_ingredients drawio](https://github.com/user-attachments/assets/5c6063bc-273f-4678-b407-9af76dd7015c)
 # UC4: Maintain a database of recipes 
-![uc4_recipes drawio](https://github.com/user-attachments/assets/6520e002-be29-4e02-96b9-9dd83d30fabe)
+![uc4_recipes drawio](https://github.com/user-attachments/assets/7aa79e3c-9601-4ae8-b1bc-58591282ea5d)
