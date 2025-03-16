@@ -86,6 +86,18 @@ Please confirm that you would like to clear your meal plan:
 >No
  Yes
 ```
+# Shopping List
+When Shopping List is selected a list of ingredients needed for the meal plan that aren't in the current ingredients list will be displayed.
+
+```
+Shopping List
+-Eggs
+-Coffee
+-Milk
+-Chicken
+-Broccoli
+
+ Exit
 ```
 Enter the ingredient that you would like to add or enter "quit" to return to the previous menu: |
 ```
