@@ -97,9 +97,34 @@ Shopping List
 -Chicken
 -Broccoli
 
+>Exit
+```
+# Ingredients
+When Ingredients is selected the user's current ingredients will be displayed alongside some optiions.
+```
+Ingredients
+-Butter
+-Potatoes
+-Steak
+
+>Add an ingredient
+ Remove an ingredient
  Exit
 ```
+## Add an Ingredient
+The user can enter a new ingredient via a text prompt. Once entered the Ingredients menu will be displayed with the new ingredient reflected.
+```
 Enter the ingredient that you would like to add or enter "quit" to return to the previous menu: |
+```
+## Remove an ingredient
+The user can select an ingredient to remove from the list. Once selected the Ingredients menu will be displayed with the removed reflected.
+```
+Select the ingredient that you would like to remove:
+>Butter
+ Potatoes
+ Steak
+
+ Exit
 ```
 Spectre.Console is also capable of displaying tables. One similar to the markdown table below will be used to display the meal plan
 | Meal | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
