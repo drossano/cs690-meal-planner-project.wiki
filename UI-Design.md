@@ -10,7 +10,7 @@ Select an option:
  Exit
 ```
 # Meal Plan
-When selecting meal plan the current meal plan will be displayed as a table with some options below it.
+The current meal plan will be displayed as a table with some options below it.
 | Meal | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
 |--------|--------|--------|--------|--------| --------|--------| --------|
 | Breakfast |
@@ -23,7 +23,7 @@ Select an option:
  Exit
 ```
 ## Edit Meal Plan
-When selecting Edit Meal Plan the user will be prompted to select the day and then the meal that they would like to edit
+The user will be prompted to select the day and then the meal that they would like to edit
 ```
 Select a day
 >Sunday
@@ -80,14 +80,14 @@ Select an option
  Exit
 ```
 ## Clear Meal Plan
-When Clear Meal Plan is selected a confirmation prompt will appear.
+A confirmation prompt will appear.
 ```
 Please confirm that you would like to clear your meal plan:
 >No
  Yes
 ```
 # Shopping List
-When Shopping List is selected a list of ingredients needed for the meal plan that aren't in the current ingredients list will be displayed.
+A list of ingredients needed for the meal plan that aren't in the current ingredients list will be displayed.
 
 ```
 Shopping List
@@ -100,7 +100,7 @@ Shopping List
 >Exit
 ```
 # Ingredients
-When Ingredients is selected the user's current ingredients will be displayed alongside some optiions.
+The user's current ingredients will be displayed alongside some optiions.
 ```
 Ingredients
 -Butter
@@ -125,6 +125,28 @@ Select the ingredient that you would like to remove:
  Steak
 
  Exit
+```
+# Recipes
+The user's current recipe list will be displayed alongside some options:
+```
+Recipes
+-Scrambled Eggs
+-Pancakes
+-Steak
+
+>Add a Recipe
+ Edit a Recipe
+ Remove a Recipe
+ Exit
+```
+## Add a Recipe
+The user will be prompted to enter the name of the new recipe via text prompt.
+```
+Enter the name of the recipe that you would like to add or enter "quit" to return to the previous menu: |
+```
+They will then be prompted to enter ingredients, looping until they enter quit. They will then return to the Recipes menu.
+```
+Enter the ingredient that you would like to add to the recipe. Enter "quit" when you are finished: |
 ```
 Spectre.Console is also capable of displaying tables. One similar to the markdown table below will be used to display the meal plan
 | Meal | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
