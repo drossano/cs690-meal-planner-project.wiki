@@ -148,9 +148,35 @@ They will then be prompted to enter ingredients, looping until they enter quit. 
 ```
 Enter the ingredient that you would like to add to the recipe. Enter "quit" when you are finished: |
 ```
-Spectre.Console is also capable of displaying tables. One similar to the markdown table below will be used to display the meal plan
-| Meal | Sunday | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday |
-|--------|--------|--------|--------|--------| --------|--------| --------|
-| Breakfast |
-| Lunch | 
-| Dinner |
+## Edit a Recipe
+The user will be prompted to select the recipe that they would like to edit.
+```
+Select the recipe that you would like to edit:
+>Scrambled Eggs
+ Pancakes
+ Steak
+
+ Exit
+```
+Next that recipe's ingredients will be displayed with some options.
+```
+Scrambled Eggs
+-Eggs
+-Butter
+
+>Add an Ingredient
+ Remove an Ingredient
+ Exit
+```
+The workflow will then resemble that for adding ingredients to a new recipe or removing ingredients from the ingredients list.
+## Remove a Recipe
+The user will be prompted to select the recipe that they would like to remove
+```
+Select the recipe that you would like to remove:
+>Scrambled Eggs
+ Pancakes
+ Steak
+
+ Exit
+```
+Once selected the user will be asked to confirm their action similar to clearing the meal plan.
