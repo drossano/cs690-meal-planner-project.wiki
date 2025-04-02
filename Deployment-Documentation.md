@@ -1,5 +1,5 @@
 # Download the Executable
-* [https://github.com/drossano/cs690-meal-planner-project/releases/tag/1.0](Go to the latest release.)
+* [Go to the latest release.](https://github.com/drossano/cs690-meal-planner-project/releases/latest)
 * Download `MealPlanner.zip`
 * Extract the archive
 
